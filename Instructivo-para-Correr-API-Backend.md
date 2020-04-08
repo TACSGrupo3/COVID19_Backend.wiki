@@ -7,6 +7,7 @@ Prerequisitos:
 2) Abrir una consola de comandos y (parado en el proyecto) compilar con maven: mvn clean install
 3) Ejectuar los siguientes comandos:
 > docker build -t covid19_grupo3/api .
+
 > docker run -p 8080:8080 -t covid19_grupo3/api
 
 # Desde Eclipse
