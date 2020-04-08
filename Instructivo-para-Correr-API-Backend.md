@@ -10,11 +10,9 @@ Prerequisitos:
 > docker run -p 8080:8080 -t covid19_grupo3/api
 
 # Desde Eclipse
+Prerequisitos:
+-Java 8
 
 1) Descargar el Repo de COVID19_Backend
 2) Importarlo al eclipse
 3) En el archivo RestApplication.java click derecho -> Run As -> Java Application
-
-# Desde Consola de Comandos
-Prerequisitos:
--Maven
