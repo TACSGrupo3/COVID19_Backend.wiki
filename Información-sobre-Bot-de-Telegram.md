@@ -1,1 +1,1 @@
-test
+https://t.me/botcovid19bot
