@@ -12,5 +12,7 @@
    Se debe usar el bot https://t.me/userinfobot, que al inicializarlo devolverá la información de su usuario,
    siendo el primer dato el id que debe usar.
 2. Se debe modificar el usuario a través del endpoint {{base_url}}/users, enviándole en el atributo      
-"telegram_chat_id" el id obtenido en el punto anterior. 
+"telegram_chat_id" el id obtenido en el punto anterior.
+
+Con su id de telegram registrado en su usuario de la app, le será posible acceder a las funcionalidades del bot
 
