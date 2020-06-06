@@ -4,11 +4,11 @@ El siguiente instructivo es para correr la aplicación COVID19 (Backend + Fronte
 
 -Directorio Raiz
 
-   |-docker-compose.yml
+-   |-docker-compose.yml
 
-   |-/COVID19_Backend
+-   |-/COVID19_Backend
 
-   |-/COVID19_Frontend
+-  |-/COVID19_Frontend
 
 2) Se debe compilar el proyecto Backend con Maven: mvn clean install
 3) Correr el docker compose:
