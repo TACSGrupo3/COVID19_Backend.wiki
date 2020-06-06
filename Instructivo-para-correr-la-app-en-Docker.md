@@ -13,5 +13,6 @@ El siguiente instructivo es para correr la aplicación COVID19 (Backend + Fronte
 2) Se debe compilar el proyecto Backend con Maven: mvn clean install
 3) Correr el docker compose:
  > docker-compose build
+
  > docker-compose up
 
