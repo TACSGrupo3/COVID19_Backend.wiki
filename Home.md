@@ -7,3 +7,7 @@ _Esta wiki se diseñó para facilitar el uso de la Api Backend._
 * [Instructivo para correr la Aplicación con Docker Compose](https://github.com/TACSGrupo3/COVID19_Backend/wiki/Instructivo-para-correr-la-app-en-Docker)
 
 ### Diagramas:
+
+## Web APP
+
+![](https://github.com/TACSGrupo3/COVID19_Backend/blob/master/docs/diagramas/ArquitecturaWebApp.jpg)
