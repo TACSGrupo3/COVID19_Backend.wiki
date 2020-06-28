@@ -6,4 +6,4 @@ _Esta wiki se diseñó para facilitar el uso de la Api Backend._
 * [Información sobre Bot de Telegram](https://github.com/TACSGrupo3/COVID19_Backend/wiki/Información-sobre-Bot-de-Telegram)
 * [Instructivo para correr la Aplicación con Docker Compose](https://github.com/TACSGrupo3/COVID19_Backend/wiki/Instructivo-para-correr-la-app-en-Docker)
 
-### JavaDocs:
+### Diagramas:
